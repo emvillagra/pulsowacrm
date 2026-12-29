@@ -243,9 +243,9 @@ html[data-theme="rose"] {
  * ============================================================ */
 
 @theme {
-  --animate-page-in: page-in 0.38s cubic-bezier(0.22, 1, 0.36, 1) both;
-  --animate-pop-in: pop-in 0.24s cubic-bezier(0.22, 1, 0.36, 1) both;
-  --animate-msg-in: msg-in 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-page-in: page-in 0.38s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  --animate-pop-in: pop-in 0.24s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  --animate-msg-in: msg-in 0.28s cubic-bezier(0.22, 1, 0.36, 1) backwards;
   --animate-shimmer: shimmer 1.6s ease-in-out infinite;
 
   @keyframes page-in {
