@@ -60,6 +60,13 @@
     "menuSettings": "Configuración",
     "menuSignOut": "Cerrar sesión"
   },
+  "KeepAlive": {
+    "action": "Conectar Supabase",
+    "success": "Conexión con la base de datos activa. Ya tienes otra semana.",
+    "error": "No se pudo conectar con la base de datos. Inténtalo de nuevo.",
+    "never": "Aún no se ha usado en este dispositivo",
+    "last": "Última conexión: {when}"
+  },
   "ModeToggle": {
     "switchMode": "Cambiar al modo {mode}"
   },
