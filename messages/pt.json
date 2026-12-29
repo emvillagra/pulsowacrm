@@ -60,6 +60,13 @@
     "menuSettings": "Configurações",
     "menuSignOut": "Sair"
   },
+  "KeepAlive": {
+    "action": "Conectar Supabase",
+    "success": "Conexão com o banco de dados ativa. Mais uma semana garantida.",
+    "error": "Não foi possível conectar ao banco de dados. Tente novamente.",
+    "never": "Ainda não usado neste dispositivo",
+    "last": "Última conexão: {when}"
+  },
   "ModeToggle": {
     "switchMode": "Mudar para o modo {mode}"
   },

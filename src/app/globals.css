@@ -88,73 +88,82 @@
  * project/Color Themes.html — change one, change the other.
  * ============================================================ */
 
-/* ---- MODE: neutral surfaces ---- */
+/* ---- MODE: neutral surfaces ----
+ * "Tarjetas azul" look: blue-tinted neutrals (hue ~262), white / navy
+ * cards floating over a soft backdrop, layered shadows (--elev-*) and
+ * a generous radius. Both modes keep the same token names. */
 
 :root,
 html[data-mode="dark"] {
-  --background: oklch(0.13 0.01 260);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.18 0.01 260);
-  --card-2: oklch(0.205 0.01 260);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.18 0.01 260);
-  --popover-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.22 0.01 260);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.22 0.01 260);
-  --muted-foreground: oklch(0.65 0.01 260);
-  --accent: oklch(0.22 0.01 260);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.28 0.01 260);
-  --input: oklch(0.28 0.01 260);
-  --chart-2: oklch(0.556 0 0);
-  --chart-3: oklch(0.439 0 0);
-  --chart-4: oklch(0.371 0 0);
-  --chart-5: oklch(0.269 0 0);
-  --radius: 0.625rem;
-  --sidebar: oklch(0.16 0.01 260);
-  --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.22 0.01 260);
-  --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: oklch(0.28 0.01 260);
-  --status-good: #0ca30c;
+  --background: oklch(0.15 0.028 264);
+  --foreground: oklch(0.975 0.006 264);
+  --card: oklch(0.205 0.03 264);
+  --card-2: oklch(0.235 0.03 264);
+  --card-foreground: oklch(0.975 0.006 264);
+  --popover: oklch(0.225 0.03 264);
+  --popover-foreground: oklch(0.975 0.006 264);
+  --secondary: oklch(0.255 0.03 264);
+  --secondary-foreground: oklch(0.975 0.006 264);
+  --muted: oklch(0.255 0.03 264);
+  --muted-foreground: oklch(0.72 0.03 264);
+  --accent: oklch(0.255 0.03 264);
+  --accent-foreground: oklch(0.975 0.006 264);
+  --destructive: oklch(0.62 0.22 27);
+  --border: oklch(0.31 0.03 264);
+  --input: oklch(0.31 0.03 264);
+  --chart-2: oklch(0.556 0.02 264);
+  --chart-3: oklch(0.439 0.02 264);
+  --chart-4: oklch(0.371 0.02 264);
+  --chart-5: oklch(0.269 0.02 264);
+  --radius: 0.875rem;
+  --sidebar: oklch(0.205 0.03 264);
+  --sidebar-foreground: oklch(0.975 0.006 264);
+  --sidebar-accent: oklch(0.255 0.03 264);
+  --sidebar-accent-foreground: oklch(0.975 0.006 264);
+  --sidebar-border: oklch(0.31 0.03 264);
+  --status-good: #22c55e;
   --status-warning: #fab219;
   --status-serious: #ec835a;
-  --status-critical: #e05252;
+  --status-critical: #ef6a6a;
+  --elev-1: 0 1px 2px oklch(0 0 0 / 0.35), 0 4px 14px oklch(0 0 0 / 0.28);
+  --elev-2: 0 2px 4px oklch(0 0 0 / 0.4), 0 12px 32px oklch(0 0 0 / 0.38);
+  --elev-pop: 0 8px 18px oklch(0 0 0 / 0.45), 0 24px 56px oklch(0 0 0 / 0.5);
 }
 
 html[data-mode="light"] {
-  --background: oklch(0.99 0.002 260);
-  --foreground: oklch(0.21 0.01 260);
+  --background: oklch(0.945 0.015 262);
+  --foreground: oklch(0.22 0.045 262);
   --card: oklch(1 0 0);
-  --card-2: oklch(0.985 0.002 260);
-  --card-foreground: oklch(0.21 0.01 260);
+  --card-2: oklch(0.975 0.008 262);
+  --card-foreground: oklch(0.22 0.045 262);
   --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.21 0.01 260);
-  --secondary: oklch(0.967 0.003 260);
-  --secondary-foreground: oklch(0.25 0.01 260);
-  --muted: oklch(0.967 0.003 260);
-  --muted-foreground: oklch(0.52 0.015 260);
-  --accent: oklch(0.96 0.004 260);
-  --accent-foreground: oklch(0.25 0.01 260);
+  --popover-foreground: oklch(0.22 0.045 262);
+  --secondary: oklch(0.955 0.012 262);
+  --secondary-foreground: oklch(0.26 0.045 262);
+  --muted: oklch(0.955 0.012 262);
+  --muted-foreground: oklch(0.5 0.035 262);
+  --accent: oklch(0.95 0.016 262);
+  --accent-foreground: oklch(0.26 0.045 262);
   --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0.004 260);
-  --input: oklch(0.922 0.004 260);
-  --chart-2: oklch(0.6 0.1 260);
-  --chart-3: oklch(0.7 0.06 260);
-  --chart-4: oklch(0.8 0.04 260);
-  --chart-5: oklch(0.87 0.03 260);
-  --radius: 0.625rem;
-  --sidebar: oklch(0.985 0.002 260);
-  --sidebar-foreground: oklch(0.21 0.01 260);
-  --sidebar-accent: oklch(0.96 0.004 260);
-  --sidebar-accent-foreground: oklch(0.25 0.01 260);
-  --sidebar-border: oklch(0.922 0.004 260);
+  --border: oklch(0.925 0.014 262);
+  --input: oklch(0.915 0.016 262);
+  --chart-2: oklch(0.6 0.1 262);
+  --chart-3: oklch(0.7 0.06 262);
+  --chart-4: oklch(0.8 0.04 262);
+  --chart-5: oklch(0.87 0.03 262);
+  --radius: 0.875rem;
+  --sidebar: oklch(1 0 0);
+  --sidebar-foreground: oklch(0.22 0.045 262);
+  --sidebar-accent: oklch(0.95 0.016 262);
+  --sidebar-accent-foreground: oklch(0.26 0.045 262);
+  --sidebar-border: oklch(0.925 0.014 262);
   --status-good: #0b7f0b;
   --status-warning: #946100;
   --status-serious: #c2532a;
   --status-critical: #c43232;
+  --elev-1: 0 1px 2px oklch(0.3 0.06 262 / 0.06), 0 4px 14px oklch(0.3 0.06 262 / 0.07);
+  --elev-2: 0 2px 4px oklch(0.3 0.06 262 / 0.08), 0 12px 32px oklch(0.3 0.06 262 / 0.12);
+  --elev-pop: 0 8px 18px oklch(0.3 0.06 262 / 0.14), 0 24px 56px oklch(0.3 0.06 262 / 0.2);
 }
 
 /* ---- ACCENT: primary color ---- */
@@ -188,17 +197,17 @@ html[data-theme="emerald"] {
 }
 
 html[data-theme="cobalt"] {
-  --primary: oklch(0.585 0.2 254);
+  --primary: oklch(0.546 0.23 263);
   --primary-foreground: oklch(0.985 0 0);
-  --primary-hover: oklch(0.66 0.18 254);
-  --primary-soft: oklch(0.585 0.2 254 / 0.12);
-  --primary-soft-2: oklch(0.585 0.2 254 / 0.22);
-  --ring: oklch(0.585 0.2 254);
-  --chart-1: oklch(0.585 0.2 254);
+  --primary-hover: oklch(0.6 0.21 263);
+  --primary-soft: oklch(0.546 0.23 263 / 0.1);
+  --primary-soft-2: oklch(0.546 0.23 263 / 0.18);
+  --ring: oklch(0.546 0.23 263);
+  --chart-1: oklch(0.546 0.23 263);
   --chart-2: oklch(0.7 0.15 220);
-  --sidebar-primary: oklch(0.585 0.2 254);
+  --sidebar-primary: oklch(0.546 0.23 263);
   --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-ring: oklch(0.585 0.2 254);
+  --sidebar-ring: oklch(0.546 0.23 263);
 }
 
 html[data-theme="amber"] {
@@ -227,6 +236,67 @@ html[data-theme="rose"] {
   --sidebar-primary: oklch(0.645 0.22 16);
   --sidebar-primary-foreground: oklch(0.985 0 0);
   --sidebar-ring: oklch(0.645 0.22 16);
+}
+
+/* ============================================================
+ * ELEVATION + MOTION
+ * ============================================================ */
+
+@theme {
+  --animate-page-in: page-in 0.38s cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-pop-in: pop-in 0.24s cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-msg-in: msg-in 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-shimmer: shimmer 1.6s ease-in-out infinite;
+
+  @keyframes page-in {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes pop-in {
+    from { opacity: 0; transform: scale(0.96); }
+    to { opacity: 1; transform: scale(1); }
+  }
+  @keyframes msg-in {
+    from { opacity: 0; transform: translateY(6px) scale(0.98); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+  }
+  @keyframes shimmer {
+    0% { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+  }
+}
+
+@utility shadow-card { box-shadow: var(--elev-1); }
+@utility shadow-card-lg { box-shadow: var(--elev-2); }
+@utility shadow-pop { box-shadow: var(--elev-pop); }
+
+/* Floating surface used by the shell panes: white / navy card, soft
+ * border, layered shadow, rounded corners. */
+@utility surface {
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-2xl);
+  box-shadow: var(--elev-1);
+}
+
+/* Lift-on-hover for clickable cards. */
+@utility lift {
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--elev-2);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
 
 @layer base {

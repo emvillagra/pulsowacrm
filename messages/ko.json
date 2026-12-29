@@ -60,6 +60,13 @@
     "menuSettings": "설정",
     "menuSignOut": "로그아웃"
   },
+  "KeepAlive": {
+    "action": "Supabase 연결",
+    "success": "데이터베이스 연결이 활성화되었습니다. 일주일 더 유지됩니다.",
+    "error": "데이터베이스에 연결하지 못했습니다. 다시 시도해 주세요.",
+    "never": "이 기기에서 아직 사용한 적 없음",
+    "last": "마지막 연결: {when}"
+  },
   "ModeToggle": {
     "switchMode": "{mode} 모드로 전환"
   },

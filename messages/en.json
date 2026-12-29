@@ -60,6 +60,13 @@
     "menuSettings": "Settings",
     "menuSignOut": "Sign out"
   },
+  "KeepAlive": {
+    "action": "Ping Supabase",
+    "success": "Database connection is active. You're good for another week.",
+    "error": "Couldn't reach the database. Please try again.",
+    "never": "Not used on this device yet",
+    "last": "Last ping: {when}"
+  },
   "ModeToggle": {
     "switchMode": "Switch to {mode} mode"
   },
